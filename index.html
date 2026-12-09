@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102a24">
+  <meta name="description" content="Terokai destinasi menarik di Malaysia, rancang perjalanan dan simpan idea percutian anda.">
+  <title>Jelajah Malaysia — Panduan Pelancongan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Navigasi utama">
+      <a class="brand" href="#home" aria-label="Jelajah Malaysia halaman utama"><span class="brand-mark">J</span><span>Jelajah<span class="brand-light">Malaysia</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#destinasi">Destinasi</a><a href="#tentang">Tentang</a><a href="#rancang">Rancang Trip</a><a href="#maklum-balas">Maklum Balas</a>
+        <a class="nav-cta" href="#destinasi">Mula Jelajah <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="wrap hero-content">
+        <p class="eyebrow"><span></span> PANDUAN PERCUTIAN MALAYSIA</p>
+        <h1>Temui keindahan<br><em>Malaysia.</em></h1>
+        <p class="hero-copy">Dari hutan hujan tropika ke pulau yang memukau — cari inspirasi untuk perjalanan anda yang seterusnya.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#destinasi">Teroka destinasi <span>↗</span></a><a class="text-link" href="#tentang">Kenali Malaysia <span>↓</span></a></div>
+        <div class="hero-note"><span class="note-line"></span><span>ALAMI. TEROKAI. HARGAI.</span></div>
+      </div>
+      <div class="hero-index">01 <span>/</span> MALAYSIA</div>
+    </section>
+
+    <section class="intro-section wrap" id="tentang">
+      <div class="section-kicker">01 — SELAMAT DATANG</div>
+      <div class="intro-grid">
+        <h2>Sebuah negara,<br><em>seribu cerita.</em></h2>
+        <div><p class="lead">Malaysia menawarkan gabungan budaya, alam semula jadi dan pengalaman yang sukar dilupakan.</p><p class="muted">Terokai destinasi pilihan, kenali keistimewaan setiap tempat dan mula susun percutian anda — semuanya di satu tempat.</p><a class="under-link" href="#destinasi">Lihat destinasi pilihan <span>↗</span></a></div>
+      </div>
+      <div class="stats-row"><div><strong>13</strong><span>Negeri</span></div><div><strong>3</strong><span>Wilayah Persekutuan</span></div><div><strong>∞</strong><span>Pengalaman untuk diterokai</span></div></div>
+    </section>
+
+    <section class="destinations-section" id="destinasi">
+      <div class="wrap">
+        <div class="section-top"><div><div class="section-kicker light-kicker">02 — PILIH DESTINASI</div><h2>Ke mana kita<br><em>hari ini?</em></h2></div><p class="section-desc">Tiga lokasi dengan karakter berbeza. Pilih suasana yang paling dekat dengan jiwa pengembara anda.</p></div>
+        <div class="filter-row"><label class="search-box"><span>⌕</span><input id="destinationSearch" type="search" placeholder="Cari destinasi..." aria-label="Cari destinasi"></label><div class="filter-buttons" role="group" aria-label="Tapis destinasi"><button class="filter-btn active" data-filter="all">Semua</button><button class="filter-btn" data-filter="nature">Alam semula jadi</button><button class="filter-btn" data-filter="beach">Pantai & pulau</button></div></div>
+        <div class="destination-grid" id="destinationGrid">
+          <article class="destination-card" data-category="nature" data-search="kuala koh kelantan taman negara hutan hujan">
+            <a class="card-image" href="#kuala-koh" aria-label="Lihat Kuala Koh"><img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1100&q=85" alt="Hutan hujan tropika yang menghijau" loading="lazy"><span class="image-tag">KELANTAN</span><span class="image-arrow">↗</span></a>
+            <div class="card-body"><div class="card-meta"><span>01 / ALAM SEMULA JADI</span><span>HUTAN</span></div><h3>Kuala Koh</h3><p>Gerbang ke landskap hutan hujan tropika dan pengalaman ekopelancongan di Kelantan.</p><a class="card-link" href="#kuala-koh">Terokai lokasi <span>↗</span></a></div>
+          </article>
+          <article class="destination-card" data-category="beach" data-search="sipadan island sabah pulau menyelam laut">
+            <a class="card-image" href="#sipadan" aria-label="Lihat Pulau Sipadan"><img src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=1100&q=85" alt="Laut tropika biru jernih" loading="lazy"><span class="image-tag">SABAH</span><span class="image-arrow">↗</span></a>
+            <div class="card-body"><div class="card-meta"><span>02 / PULAU</span><span>LAUT</span></div><h3>Pulau Sipadan</h3><p>Destinasi menyelam terkenal dengan terumbu karang dan kepelbagaian hidupan marin.</p><a class="card-link" href="#sipadan">Terokai lokasi <span>↗</span></a></div>
+          </article>
+          <article class="destination-card" data-category="beach" data-search="port dickson negeri sembilan pantai">
+            <a class="card-image" href="#port-dickson" aria-label="Lihat Port Dickson"><img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1100&q=85" alt="Ombak laut di pantai" loading="lazy"><span class="image-tag">NEGERI SEMBILAN</span><span class="image-arrow">↗</span></a>
+            <div class="card-body"><div class="card-meta"><span>03 / PANTAI</span><span>SANTAI</span></div><h3>Port Dickson</h3><p>Pilihan percutian tepi laut untuk berehat, menikmati pantai dan aktiviti keluarga.</p><a class="card-link" href="#port-dickson">Terokai lokasi <span>↗</span></a></div>
+          </article>
+        </div>
+        <p class="empty-state" id="emptyState" hidden>Tiada destinasi ditemui. Cuba kata kunci lain.</p>
+      </div>
+    </section>
+
+    <section class="detail-section wrap" id="kuala-koh">
+      <div class="detail-image"><img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1300&q=85" alt="Suasana hutan tropika" loading="lazy"><span class="vertical-label">KELANTAN · MALAYSIA</span></div>
+      <div class="detail-copy"><div class="section-kicker">DESTINASI 01 / KELANTAN</div><h2>Keindahan<br><em>Kuala Koh.</em></h2><p>Kuala Koh merupakan pintu masuk ke kawasan Taman Negara di Kelantan. Nikmati suasana hutan hujan, sungai dan aktiviti alam semula jadi bersama pemandu yang bertauliah.</p><ul class="detail-list"><li>Jelajah hutan berpandu</li><li>Kenali ekosistem dan hidupan liar</li><li>Pengalaman alam dan budaya setempat</li></ul><a class="btn btn-dark" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Kuala+Koh+National+Park+Kelantan">Lihat peta <span>↗</span></a></div>
+    </section>
+
+    <section class="detail-section detail-reverse wrap" id="sipadan">
+      <div class="detail-image"><img src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=1300&q=85" alt="Laut biru jernih dan pulau tropika" loading="lazy"><span class="vertical-label">SABAH · MALAYSIA</span></div>
+      <div class="detail-copy"><div class="section-kicker">DESTINASI 02 / SABAH</div><h2>Dunia biru<br><em>Sipadan.</em></h2><p>Pulau Sipadan terkenal dalam kalangan penyelam kerana ekosistem marin yang kaya. Lawatan dan aktiviti menyelam tertakluk kepada permit serta peraturan pemuliharaan semasa.</p><ul class="detail-list"><li>Terumbu karang dan hidupan marin</li><li>Pengalaman menyelam bertaraf dunia</li><li>Rancang permit lebih awal</li></ul><a class="btn btn-dark" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Sipadan+Island+Sabah">Lihat peta <span>↗</span></a></div>
+    </section>
+
+    <section class="detail-section wrap" id="port-dickson">
+      <div class="detail-image"><img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1300&q=85" alt="Pantai dan ombak laut" loading="lazy"><span class="vertical-label">NEGERI SEMBILAN · MALAYSIA</span></div>
+      <div class="detail-copy"><div class="section-kicker">DESTINASI 03 / NEGERI SEMBILAN</div><h2>Rehat di<br><em>Port Dickson.</em></h2><p>Port Dickson menawarkan pantai yang mudah dikunjungi untuk percutian santai. Pilih pantai yang sesuai, semak keadaan laut dan rancang aktiviti mengikut cuaca.</p><ul class="detail-list"><li>Pantai dan aktiviti keluarga</li><li>Tanjung Tuan dan Muzium Tentera</li><li>Kafe serta makanan laut tempatan</li></ul><a class="btn btn-dark" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Port+Dickson+Negeri+Sembilan">Lihat peta <span>↗</span></a></div>
+    </section>
+
+    <section class="planner-section" id="rancang">
+      <div class="wrap planner-grid">
+        <div class="planner-heading"><div class="section-kicker light-kicker">03 — RANCANG PERJALANAN</div><h2>Perjalanan hebat<br>bermula dengan<br><em>perancangan.</em></h2><p>Simpan rancangan percutian anda dalam pelayar ini. Anda boleh kembali dan melihatnya pada peranti yang sama.</p><div class="planner-note">✳ Data disimpan secara setempat pada peranti anda.</div></div>
+        <form class="planner-form" id="tripForm">
+          <div class="form-heading"><span>BUAT PELAN PERCUTIAN</span><span>01 / 01</span></div>
+          <label>Destinasi<select name="destination" id="tripDestination" required><option value="">Pilih destinasi</option><option>Kuala Koh, Kelantan</option><option>Pulau Sipadan, Sabah</option><option>Port Dickson, Negeri Sembilan</option></select></label>
+          <div class="form-two"><label>Tarikh mula<input type="date" name="date" id="tripDate" required></label><label>Bilangan orang<input type="number" name="people" min="1" max="50" value="2" required></label></div>
+          <label>Jenis penginapan<select name="stay"><option>Belum pasti</option><option>Hotel</option><option>Homestay</option><option>Chalet / Resort</option><option>Tiada penginapan</option></select></label>
+          <label>Nota perjalanan<textarea name="notes" rows="3" placeholder="Contoh: mahu aktiviti keluarga, bajet sederhana..."></textarea></label>
+          <button class="btn btn-accent" type="submit">Simpan rancangan <span>↗</span></button>
+          <p class="form-message" id="tripMessage" role="status"></p>
+          <div class="saved-plan" id="savedPlan" hidden></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="feedback-section wrap" id="maklum-balas">
+      <div><div class="section-kicker">04 — SUARA ANDA</div><h2>Bantu kami<br><em>jadi lebih baik.</em></h2><p class="muted">Kongsi pendapat tentang panduan ini. Maklum balas akan disimpan pada pelayar ini.</p></div>
+      <form class="feedback-form" id="feedbackForm"><label>Nama<input name="name" required maxlength="60" placeholder="Nama anda"></label><label>Alamat e-mel <span class="optional">(pilihan)</span><input type="email" name="email" placeholder="nama@email.com"></label><label>Maklum balas<textarea name="message" rows="4" required maxlength="1000" placeholder="Apa yang boleh kami perbaiki?"></textarea></label><button class="btn btn-dark" type="submit">Hantar maklum balas <span>↗</span></button><p class="form-message" id="feedbackMessage" role="status"></p></form>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="wrap footer-top"><a class="brand footer-brand" href="#home"><span class="brand-mark">J</span><span>Jelajah<span class="brand-light">Malaysia</span></span></a><p>Terokai keindahan. Cipta kenangan.</p><a href="#home" class="back-top">Kembali ke atas ↑</a></div><div class="wrap footer-bottom"><span>© <span id="year"></span> Jelajah Malaysia</span><span>Dibina untuk pencinta pengembaraan.</span></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
